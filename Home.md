@@ -17,7 +17,7 @@ $kanalimz = "@VulkanStar"; //kanal useri
    }
 
 function bot($method,$datas=[]){
-    $url = "https://api.telegram.org/bot686390075:AAGkPKJrqoSoIijktRRR_X5-bphHMOgD7ik/".$method;
+    $url = "https://api.telegram.org/bot".API_KEY."/".$method;
     $ch = curl_init();
     curl_setopt($ch,CURLOPT_URL,$url);
 curl_setopt($ch,CURLOPT_RETURNTRANSFER,true);
